@@ -6,7 +6,7 @@ A full-stack, stateful AI chat assistant built for travel agencies that conducts
 
 ---
 <img width="1920" height="913" alt="image" src="https://github.com/user-attachments/assets/b038d98b-0ad6-4501-8319-db551090bb02" />
-<img width="1920" height="913" alt="image" src="https://github.com/user-attachments/assets/4b4fc070-4ec4-4687-9bfa-b8465bd6203a" />
+
 
 
 ## Key Technical Highlights
